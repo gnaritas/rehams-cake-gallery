@@ -1,0 +1,120 @@
+/* Reham's Cake Gallery — Lynnwood WA (template-v2 custom, 2026-12-10, t_5d1f9595)
+   Warm bakery palette: cream, date-cocoa, gold, pistachio, rose. Georgia display / system sans body. */
+:root{
+  --cream:#faf5ec; --cream2:#f3ead9; --card:#fffdf8;
+  --ink:#33211b; --ink2:#5c4437; --line:#e6d9c3;
+  --gold:#c08a2d; --gold2:#d9a441; --goldsoft:#f4e6c8;
+  --pist:#77855a; --rose:#b4536b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;font-size:17px}
+img,svg{max-width:100%;height:auto}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:8px 14px;border-radius:0 0 8px 0;z-index:99}
+.skip:focus{left:0}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(250,245,236,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(4px)}
+.topwrap{display:flex;align-items:center;gap:18px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.brand{font-family:Georgia,"Times New Roman",serif;font-size:1.25rem;font-weight:700;color:var(--ink);white-space:nowrap}
+.brand em{font-style:normal;color:var(--gold)}
+.brandmark{color:var(--gold2);font-size:.95em}
+.nav{display:flex;gap:4px;flex:1;flex-wrap:wrap}
+.nav a{color:var(--ink2);padding:7px 12px;border-radius:8px;font-size:.95rem}
+.nav a:hover{background:var(--cream2);text-decoration:none}
+.nav a.on{color:var(--ink);font-weight:600;background:var(--goldsoft)}
+.btn{display:inline-block;background:var(--gold);color:#fff;padding:11px 20px;border-radius:10px;font-weight:600;border:0;font-size:1rem;cursor:pointer}
+.btn:hover{background:#a9761f;text-decoration:none}
+.btn-ghost{background:transparent;color:var(--ink);border:2px solid var(--ink2)}
+.btn-ghost:hover{background:var(--cream2);text-decoration:none}
+.btn-call{margin-left:auto;white-space:nowrap;font-size:.92rem;padding:9px 14px}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--cream) 0%,var(--cream2) 58%,var(--goldsoft) 130%);border-bottom:1px solid var(--line)}
+.herogrid{display:grid;grid-template-columns:1.35fr .8fr;gap:30px;align-items:center;padding-top:54px;padding-bottom:54px}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:var(--pist);font-weight:700;margin-bottom:14px}
+h1{font-family:Georgia,serif;font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.14;font-weight:700;margin-bottom:16px}
+.lede{font-size:1.12rem;color:var(--ink2);max-width:56ch}
+.ctas{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.bakart{width:100%;max-width:340px;margin-left:auto;display:block}
+
+/* stats strip */
+.strip{background:var(--ink);color:var(--cream)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-top:22px;padding-bottom:22px;text-align:center}
+.stats b{display:block;font-family:Georgia,serif;font-size:1.5rem;color:var(--gold2)}
+.stats span{font-size:.86rem;color:#d9c9b8}
+
+/* sections */
+.sect{padding:52px 0}
+.sect-alt{background:var(--cream2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sect h2{font-family:Georgia,serif;font-size:1.7rem;margin-bottom:18px}
+.sect .lede{margin-bottom:8px}
+
+/* cards */
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cards2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{font-family:Georgia,serif;font-size:1.15rem;margin-bottom:8px;color:var(--ink)}
+.card p{font-size:.95rem;color:var(--ink2)}
+.card p + p{margin-top:10px}
+.more{font-weight:600}
+
+/* split */
+.split{display:grid;grid-template-columns:1.2fr .9fr;gap:34px;align-items:start}
+.notebox{background:var(--goldsoft);border:1px solid var(--gold2);border-radius:14px;padding:20px}
+.notebox h3{font-family:Georgia,serif;margin-bottom:10px;font-size:1.1rem}
+.notebox p{font-size:.95rem;color:var(--ink2)}
+.notebox p + p{margin-top:10px}
+.note{margin-top:22px;font-size:.95rem;color:var(--ink2);background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:12px 16px}
+.tiny{font-size:.82rem;color:var(--ink2);margin-top:10px}
+
+/* prose pages */
+.pagehead{background:linear-gradient(160deg,var(--cream) 0%,var(--cream2) 100%);border-bottom:1px solid var(--line);padding-top:44px;padding-bottom:38px}
+.pagehead h1{margin-bottom:6px}
+.prose{max-width:760px}
+.prose p{margin-bottom:16px}
+.prose h2{font-family:Georgia,serif;font-size:1.4rem;margin:30px 0 12px}
+.prose blockquote{border-left:4px solid var(--gold2);background:var(--card);padding:14px 18px;border-radius:0 10px 10px 0;font-family:Georgia,serif;font-style:italic;color:var(--ink2);margin:22px 0 6px}
+.sig{color:var(--pist);font-size:.9rem;margin-bottom:22px}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+
+/* map */
+.mapbox{border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 2px 10px rgba(51,33,27,.08)}
+.mapbox iframe{width:100%;height:340px;border:0;display:block}
+
+/* contact form */
+.cform{display:grid;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.cform label{display:grid;gap:5px;font-size:.9rem;font-weight:600;color:var(--ink2)}
+.cform input,.cform textarea{font:inherit;font-size:.95rem;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink)}
+.cform input:focus,.cform textarea:focus{outline:2px solid var(--gold2);border-color:var(--gold)}
+.cform .btn{justify-self:start}
+
+/* footer */
+.foot{background:var(--ink);color:#e8dcc9;margin-top:20px}
+.footgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:26px;padding-top:38px;padding-bottom:26px}
+.footbrand{font-family:Georgia,serif;font-weight:700;font-size:1.15rem;color:#fff;margin-bottom:8px}
+.foothead{text-transform:uppercase;letter-spacing:.12em;font-size:.75rem;color:var(--gold2);font-weight:700;margin-bottom:8px}
+.footline{font-size:.9rem;color:#cbb9a4}
+.footline a{color:#e8dcc9;text-decoration:underline}
+.foot a:hover{color:#fff}
+.copy{border-top:1px solid #4a352b;margin-top:8px;padding:14px 18px;text-align:center;font-size:.82rem}
+
+@media (max-width:900px){
+  .herogrid{grid-template-columns:1fr;padding-top:38px;padding-bottom:38px}
+  .bakart{margin:0 auto}
+  .cards3{grid-template-columns:1fr}
+  .cards2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footgrid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr;gap:8px}
+  .btn-call{margin-left:0}
+}
+@media (max-width:700px){
+  body{font-size:16px}
+  .topwrap{gap:10px}
+  .nav{order:3;width:100%}
+  .sect{padding:38px 0}
+}
