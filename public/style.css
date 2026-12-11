@@ -4,11 +4,12 @@
   --cream:#faf5ec; --cream2:#f3ead9; --card:#fffdf8;
   --ink:#33211b; --ink2:#5c4437; --line:#e6d9c3;
   --gold:#c08a2d; --gold2:#d9a441; --goldsoft:#f4e6c8;
-  --pist:#77855a; --rose:#b4536b;
+  --pist:#5f6c46; --rose:#b4536b;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;font-size:17px}
+body{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;font-size:17px;display:flex;flex-direction:column;min-height:100vh}
+.foot{margin-top:auto}
 img,svg{max-width:100%;height:auto}
 a{color:var(--gold);text-decoration:none}
 a:hover{text-decoration:underline}
@@ -56,11 +57,11 @@ h1{font-family:Georgia,serif;font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.14
 /* cards */
 .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .cards2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
 .card h3{font-family:Georgia,serif;font-size:1.15rem;margin-bottom:8px;color:var(--ink)}
 .card p{font-size:.95rem;color:var(--ink2)}
 .card p + p{margin-top:10px}
-.more{font-weight:600}
+.more{font-weight:600;margin-top:auto;padding-top:12px}
 
 /* split */
 .split{display:grid;grid-template-columns:1.2fr .9fr;gap:34px;align-items:start}
