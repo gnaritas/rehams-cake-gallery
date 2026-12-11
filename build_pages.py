@@ -150,9 +150,9 @@ P["index.html"] = (head(
 <section class="sect"><div class="wrap">
   <h2>What comes out of the kitchen</h2>
   <div class="cards3">
-    <article class="card"><h3>Baklava</h3><p>Egyptian-style baklava — the sweet the shop is known for at markets and pop-ups around Seattle, and a centerpiece of its Ramadan tables.</p><p><a class="more" href="/sweets/baklava">About the baklava \u2192</a></p></article>
+    <article class="card"><h3>Baklava</h3><p>Egyptian-style baklava — the sweet the shop is known for at markets and pop-ups around Seattle, and a centerpiece of its Ramadan tables.</p><p><a class="more" href="/sweets-baklava">About the baklava \u2192</a></p></article>
     <article class="card"><h3>Cakes</h3><p>Birthday and celebration cakes baked to order — the announced lineup includes a Dubai chocolate cake among the sweets Reham lists for the new shop.</p><p><a class="more" href="/sweets">See all the sweets \u2192</a></p></article>
-    <article class="card"><h3>Cookies &amp; tins</h3><p>Signature cookie tins from the holiday markets, plus a handcrafted Christmas countdown calendar of twelve cookies.</p><p><a class="more" href="/sweets/holiday-orders">Holiday orders \u2192</a></p></article>
+    <article class="card"><h3>Cookies &amp; tins</h3><p>Signature cookie tins from the holiday markets, plus a handcrafted Christmas countdown calendar of twelve cookies.</p><p><a class="more" href="/sweets-holiday-orders">Holiday orders \u2192</a></p></article>
   </div>
 </div></section>
 
@@ -227,9 +227,9 @@ P["sweets.html"] = (head(
 
 <section class="sect"><div class="wrap">
   <div class="cards3">
-    <article class="card"><h3>Baklava</h3><p>Egyptian-style baklava — layered, golden, and the sweet Reham is best known for at Seattle markets. A centerpiece of the shop's Ramadan tables, when the desserts are baked only for the holy month.</p><p><a class="more" href="/sweets/baklava">About the baklava \u2192</a></p></article>
+    <article class="card"><h3>Baklava</h3><p>Egyptian-style baklava — layered, golden, and the sweet Reham is best known for at Seattle markets. A centerpiece of the shop's Ramadan tables, when the desserts are baked only for the holy month.</p><p><a class="more" href="/sweets-baklava">About the baklava \u2192</a></p></article>
     <article class="card"><h3>Cakes</h3><p>Birthday and celebration cakes baked to order. The announced lineup for the new shop includes a Dubai chocolate cake — the trend dessert reworked with the family's own touch.</p></article>
-    <article class="card"><h3>Cookies &amp; tins</h3><p>Signature cookie tins from the holiday markets, and the Christmas Cookie Countdown Calendar: twelve individually handcrafted cookies, one for each day of the countdown.</p><p><a class="more" href="/sweets/holiday-orders">Holiday orders \u2192</a></p></article>
+    <article class="card"><h3>Cookies &amp; tins</h3><p>Signature cookie tins from the holiday markets, and the Christmas Cookie Countdown Calendar: twelve individually handcrafted cookies, one for each day of the countdown.</p><p><a class="more" href="/sweets-holiday-orders">Holiday orders \u2192</a></p></article>
   </div>
   <div class="cards2">
     <article class="card"><h3>Kunafa</h3><p>The dessert Reham's father always asked for — kunafa, "no cream, please, because he didn't like cream." It stays on the menu the way he made it.</p></article>
@@ -244,7 +244,7 @@ P["sweets.html"] = (head(
 P["baklava.html"] = (head(
     "Egyptian Baklava — Reham's Cake Gallery, Lynnwood WA",
     "Egyptian-style baklava from Reham's Cake Gallery in Lynnwood — the sweet the family is known for at Seattle markets and its Ramadan festivals.",
-    "/sweets/baklava", ld_breadcrumb([("Home","/"),("Sweets","/sweets"),("Baklava","/sweets/baklava")]))
+    "/sweets-baklava", ld_breadcrumb([("Home","/"),("Sweets","/sweets"),("Baklava","/sweets-baklava")]))
 + f'''<body>
 <a class="skip" href="#main">Skip to content</a>
 {nav("/sweets")}
@@ -268,7 +268,7 @@ P["baklava.html"] = (head(
 P["holiday.html"] = (head(
     "Holiday Orders &amp; Home Pickup — Reham's Cake Gallery, Lynnwood WA",
     "Order Reham's Cake Gallery sweets for home pickup or delivery in the Lynnwood area while the Alderwood Mall storefront is being readied — cookie tins and countdown calendars included.",
-    "/sweets/holiday-orders", ld_breadcrumb([("Home","/"),("Sweets","/sweets"),("Holiday Orders","/sweets/holiday-orders")]) + ld_service(
+    "/sweets-holiday-orders", ld_breadcrumb([("Home","/"),("Sweets","/sweets"),("Holiday Orders","/sweets-holiday-orders")]) + ld_service(
         "Holiday orders & home pickup",
         "Christmas and holiday orders from Reham's Cake Gallery for home pickup or delivery in the Lynnwood area, taken through Facebook and Instagram while the Alderwood Mall storefront is being readied."))
 + f'''<body>
@@ -395,7 +395,7 @@ P["404.html"] = (head(
 
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "public")
 os.makedirs(out, exist_ok=True)
-NESTED = {"baklava.html": "sweets/baklava.html", "holiday.html": "sweets/holiday-orders.html"}
+NESTED = {"baklava.html": "sweets-baklava.html", "holiday.html": "sweets-holiday-orders.html"}
 for fn, body in P.items():
     fn = NESTED.get(fn, fn)
     dst = os.path.join(out, fn)
@@ -405,7 +405,7 @@ for fn, body in P.items():
     print("wrote", fn, len(body))
 
 # sitemap
-urls = ["/", "/story", "/sweets", "/sweets/baklava", "/sweets/holiday-orders", "/contact", "/privacy"]
+urls = ["/", "/story", "/sweets", "/sweets-baklava", "/sweets-holiday-orders", "/contact", "/privacy"]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 for u in urls:
     sm += f"  <url><loc>{ORIGIN}{u}</loc></url>\n"
