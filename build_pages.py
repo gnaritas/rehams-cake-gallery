@@ -395,8 +395,12 @@ P["404.html"] = (head(
 
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "public")
 os.makedirs(out, exist_ok=True)
+NESTED = {"baklava.html": "sweets/baklava.html", "holiday.html": "sweets/holiday-orders.html"}
 for fn, body in P.items():
-    with open(os.path.join(out, fn), "w") as f:
+    fn = NESTED.get(fn, fn)
+    dst = os.path.join(out, fn)
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    with open(dst, "w") as f:
         f.write(BUILT + "\n" + body)
     print("wrote", fn, len(body))
 
